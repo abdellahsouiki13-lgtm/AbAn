@@ -1,0 +1,23 @@
+.cnt1{
+    text-align: center;
+    margin-top: 150px;
+}
+.cnt1 p{
+    font-size: 40px;
+    color: brown;
+    text-shadow: 0 0 15px rgb(red, green, blue);
+}
+.cnt1 p{
+    font-size: 25px;
+    margin-bottom: 60px;
+}
+.cnt1 button{
+    background-color: rgb(red, green, blue);
+    color: rgb(199, 28, 28);
+    border: none;
+    padding: 12px 25px;
+    font-size: 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    box-shadow: 0 0 20px black;
+}
