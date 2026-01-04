@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        c1{
+           background-image: url("12.jpg"); 
+        }
+    </style>
+</head>
+<body>
+    <form method="post" action="">
+        <label for="">nom</label><input type="text" name="nom" id=""><br>
+        <label for="">prenom</label><input type="text" name="prenom" id=""><br>
+        <input type="submit" value="valid">
+    </form>
+    <div class="c1">
+        <h1>informatique</h1><br>
+
+       <h5>ayoub</h5>
+        <h2>abou</h2>
+        <h4>boutrfas</h4>
+
+        <div id="d1">
+            <h1>formalo</h1>
+        </div>
+    </div>
+    <script>
+        let c=document.getElementsByClassName("c1")[0];
+        console.log("class c1 :",c.innerHTML) 
+        let d=document.getElementById("d1");
+        console.log("ID d1", d.innerHTML)
+        let h=document.getElementsByTagName("h1");
+        console.log("tag h1 [0]:", h[0].innerHTML);
+    </script>
+</body>
+</html>
